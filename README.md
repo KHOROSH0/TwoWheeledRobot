@@ -7,6 +7,6 @@
 Для запуска нужен Matplotlib.
 
 ```bash
-python "opt_bvdd(1).py"
+python "modeling.py"
 ```
 
